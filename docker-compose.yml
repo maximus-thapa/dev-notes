@@ -1,0 +1,14 @@
+services:
+  backend:
+    image: maximusthapa/dev-notes-backend
+    ports:
+      - "3001:3000"
+
+  frontend:
+    image: maximusthapa/dev-notes-frontend
+    ports:
+      - "3000:3000"
+    environment:
+      API_URL: http://backend:3000
+    depends_on:
+      - backend
