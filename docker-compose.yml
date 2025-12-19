@@ -1,11 +1,11 @@
 services:
   backend:
-    image: maximusthapa/dev-notes-backend
+    image: maximusthapa/dev-notes-backend:v1
     ports:
       - "3001:3000"
 
   frontend:
-    image: maximusthapa/dev-notes-frontend
+    image: maximusthapa/dev-notes-frontend:v2
     ports:
       - "3000:3000"
     environment:
