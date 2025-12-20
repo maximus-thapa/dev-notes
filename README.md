@@ -2,7 +2,7 @@
 
 ---
 
-## Diagram
+## Architecture Diagram
 
 ```
 Browser
